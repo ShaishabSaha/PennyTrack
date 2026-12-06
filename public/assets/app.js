@@ -1,0 +1,1 @@
+document.querySelectorAll('input[type="number"]').forEach(i=>i.addEventListener('input',()=>{if(Number(i.value)<0)i.value='';}));
