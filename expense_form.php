@@ -1,5 +1,5 @@
-<?php require_once __DIR__ . '/../config/database.php';
-require_once __DIR__ . '/../includes/auth.php';
+<?php require_once __DIR__ . '/config/database.php';
+require_once __DIR__ . '/includes/auth.php';
 require_login();
 $uid = (int) $_SESSION['user_id'];
 $id = (int) ($_GET['id'] ?? 0);
@@ -43,7 +43,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 $title = $editing ? 'Edit expense' : 'Add expense';
-require __DIR__ . '/../includes/header.php'; ?>
+require __DIR__ . '/includes/header.php'; ?>
 <div class="narrow">
     <div class="page-head">
         <div>
@@ -73,4 +73,4 @@ require __DIR__ . '/../includes/header.php'; ?>
                 class="btn primary" type="submit"><?= $editing ? 'Save changes' : 'Save expense' ?></button>
         </form>
     </div>
-</div><?php require __DIR__ . '/../includes/footer.php'; ?>
+</div><?php require __DIR__ . '/includes/footer.php'; ?>

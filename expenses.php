@@ -1,5 +1,5 @@
-<?php require_once __DIR__ . '/../config/database.php';
-require_once __DIR__ . '/../includes/auth.php';
+<?php require_once __DIR__ . '/config/database.php';
+require_once __DIR__ . '/includes/auth.php';
 require_login();
 $title = 'All expenses';
 $uid = (int) $_SESSION['user_id'];
@@ -29,7 +29,7 @@ $stmt = db()->prepare($sql);
 $stmt->bind_param($types, ...$params);
 $stmt->execute();
 $rows = $stmt->get_result();
-require __DIR__ . '/../includes/header.php'; ?>
+require __DIR__ . '/includes/header.php'; ?>
 <div class="page-head">
     <div>
         <div class="eyebrow">LEDGER</div>
@@ -77,4 +77,4 @@ require __DIR__ . '/../includes/header.php'; ?>
             </tbody>
         </table>
     </div>
-</div><?php require __DIR__ . '/../includes/footer.php'; ?>
+</div><?php require __DIR__ . '/includes/footer.php'; ?>
