@@ -2,6 +2,8 @@
 
 PennyTrack is a small, database-driven personal expense manager built with semantic HTML, responsive CSS, vanilla JavaScript, Core PHP and MySQL/MariaDB. It supports registration, login/logout, dashboard summaries, expense CRUD, category/date filtering, and a monthly category-wise chart.
 
+**Live Website: https://pennytrack.freedev.app/**
+
 ## Requirements
 - XAMPP (Apache + MySQL) or another compatible PHP 8.0+ and MySQL/MariaDB host
 - A web browser
